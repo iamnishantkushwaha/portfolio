@@ -6,7 +6,8 @@ const personId = `${canonicalUrl}#person`;
 const siteId = `${canonicalUrl}#website`;
 const pageId = `${canonicalUrl}#webpage`;
 const serviceId = `${canonicalUrl}#service`;
-const ogImage = `${canonicalUrl}og-image.png`;
+// Versioned filename: LinkedIn/X cache previews per image URL, so reusing og-image.png keeps the old banner.
+const ogImage = `${canonicalUrl}og-nishant-kushwaha-v2.png`;
 
 export function siteMetadata(indexable: boolean): Metadata {
   return {

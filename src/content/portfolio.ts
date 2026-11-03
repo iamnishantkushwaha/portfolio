@@ -10,7 +10,7 @@ export const identity = {
     "Hire Nishant Kushwaha, a full stack developer in Jabalpur, India. React, Node.js, MongoDB, PostgreSQL, Shopify and IoT prototypes for websites, web apps and APIs.",
   socialTitle: "Nishant Kushwaha | Full Stack MERN Developer",
   socialDescription:
-    "Full Stack Developer building web platforms with React.js, Node.js, Express.js, MongoDB and PostgreSQL.",
+    "Full Stack MERN Developer specializing in React.js, Node.js, Express.js, MongoDB, API development and AI-powered applications.",
 } as const;
 
 export const navigation = [

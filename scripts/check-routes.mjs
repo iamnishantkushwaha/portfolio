@@ -30,7 +30,7 @@ function html(response) { return response.body.toString("utf8"); }
 const page = await request("/");
 assert.equal(page.status, 200);
 assert.match(html(page), /<link[^>]+rel="canonical"[^>]+href="https:\/\/nishantkushwaha.dev\/"/);
-assert.match(html(page), /<meta[^>]+property="og:image"[^>]+content="https:\/\/nishantkushwaha.dev\/og-image.png"/);
+assert.match(html(page), /<meta[^>]+property="og:image"[^>]+content="https:\/\/nishantkushwaha.dev\/og-nishant-kushwaha-v2.png"/);
 assert.match(html(page), /<meta[^>]+name="twitter:card"[^>]+content="summary_large_image"/);
 assert.equal((html(page).match(/<h1(?:\s|>)/g) ?? []).length, 1);
 for (const id of ["top", "story", "work", "services", "fit", "journey", "faq", "contact"]) assert.match(html(page), new RegExp(`id="${id}"`));
