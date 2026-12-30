@@ -29,7 +29,7 @@ export const sections = [
   { id: "contact", label: "Contact" },
 ] as const;
 
-export const marquee = ["React.js", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "Shopify", "REST APIs"] as const;
+export const marquee = ["React.js", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "Shopify", "WordPress", "REST APIs"] as const;
 
 export const chapters = [
   { title: ["It starts in the", { em: "browser." }], body: "React.js and JavaScript turn a need into an interface people can actually use.", chips: ["React.js", "JavaScript"] },
@@ -37,8 +37,8 @@ export const chapters = [
   { title: ["Data lives where it", { em: "fits." }], body: "MongoDB for flexible documents, PostgreSQL when relationships matter.", chips: ["MongoDB", "PostgreSQL"] },
   {
     title: ["Other services", { em: "plug in." }],
-    body: "Third-party APIs and Shopify storefronts are core. AI and messaging tools are integrations from AI-assisted projects. Solid is core, dashed is exposure.",
-    chips: ["Third-party APIs", "Shopify"],
+    body: "Third-party APIs, Shopify storefronts and WordPress sites are core. AI and messaging tools are integrations from AI-assisted projects. Solid is core, dashed is exposure.",
+    chips: ["Third-party APIs", "Shopify", "WordPress"],
     exposure: ["Gemini", "Groq", "OpenAI", "WhatsApp", "FastAPI", "React Native"],
   },
   { title: ["And it", { em: "ships." }], body: "A working version in front of real users. APIFlowy is live right now.", cta: { label: "Open the live demo", href: "https://apiflowy.onrender.com/" } },
@@ -92,7 +92,7 @@ export const recruiterRows = [
   { label: "Role", value: "Full stack (MERN) developer, open to full-time roles" },
   { label: "Now", value: "MERN Stack Developer Intern at ADRS Techno Pvt. Ltd., since December 2025" },
   { label: "Education", value: "B.Tech in IoT & Cybersecurity, Shri Ram Institute of Science & Technology, 2023 to 2027" },
-  { label: "Stack", value: "React.js, JavaScript, Node.js, Express.js, MongoDB, PostgreSQL, Shopify, REST APIs" },
+  { label: "Stack", value: "React.js, JavaScript, Node.js, Express.js, MongoDB, PostgreSQL, Shopify, WordPress, REST APIs" },
 ] as const;
 
 export const needs = [

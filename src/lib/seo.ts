@@ -23,7 +23,7 @@ export function siteMetadata(indexable: boolean): Metadata {
     keywords: [
       "Nishant Kushwaha", "full stack developer for hire", "MERN stack developer", "React.js developer", "Node.js developer",
       "freelance web developer India", "web developer Jabalpur", "website developer", "web app developer", "REST API developer",
-      "Shopify developer", "IoT developer", "ESP32-CAM", "AI integration developer", "WhatsApp API integration", "APIFlowy",
+      "Shopify developer", "WordPress developer", "IoT developer", "ESP32-CAM", "AI integration developer", "WhatsApp API integration", "APIFlowy",
     ],
     alternates: { canonical: canonicalUrl, types: { "text/plain": [
       { url: `${canonicalUrl}llms.txt`, title: "Portfolio summary" },
@@ -51,7 +51,7 @@ export function siteMetadata(indexable: boolean): Metadata {
   };
 }
 
-const skills = ["React.js", "JavaScript", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "REST APIs", "Shopify", "Tailwind CSS", "ESP32-CAM", "IoT"];
+const skills = ["React.js", "JavaScript", "Node.js", "Express.js", "MongoDB", "PostgreSQL", "REST APIs", "Shopify", "WordPress", "Tailwind CSS", "ESP32-CAM", "IoT"];
 
 // Every claim below is also visible on the page; no ratings, reviews, prices or unverified credentials.
 export const structuredData = {
