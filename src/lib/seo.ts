@@ -154,7 +154,7 @@ export function serializeJsonLd(value: unknown): string {
 export function llmsText(): string {
   return `# ${identity.name}
 
-> Full stack (MERN) developer in Jabalpur, India, open to full-time roles and client projects. Builds websites, web apps, REST APIs, Shopify stores, AI and WhatsApp integrations, and IoT prototypes. Works remotely.
+> Full stack (MERN) developer in Jabalpur, India, open to full-time roles and client projects. Builds websites, web apps, REST APIs, Shopify stores, WordPress sites, AI and WhatsApp integrations, and IoT prototypes. Works remotely.
 
 This summary describes the public portfolio at ${canonicalUrl}. Project statuses and professional details match the website. Contact: ${identity.email}
 

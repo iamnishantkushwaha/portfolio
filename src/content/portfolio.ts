@@ -99,6 +99,7 @@ export const needs = [
   { title: "A REST API or backend", body: "I'd design and build a Node.js and Express API with MongoDB or PostgreSQL behind it.", related: "Related: APIFlowy, a live API automation platform." },
   { title: "A React web app", body: "I'd build the React interface and the API it talks to, end to end.", related: "Related: Invoice App, currently in progress." },
   { title: "A Shopify store", body: "I'd build or customise a Shopify storefront around your products.", related: "Related: the Vistaar eSIM storefront." },
+  { title: "A WordPress website", body: "I'd build or customise a WordPress website around your content and business.", related: "Related: WordPress is part of my core stack." },
   { title: "AI or WhatsApp integration", body: "I'd connect Gemini, Groq, OpenAI or WhatsApp APIs into your product flow.", related: "Related: APIFlowy uses Gemini and Groq." },
   { title: "An IoT prototype", body: "I'd prototype a hardware and software idea with an ESP32-CAM.", related: "Related: the ESP32-CAM Attendance prototype." },
 ] as const;
@@ -113,6 +114,7 @@ export const services = [
   { name: "Websites and web apps", detail: "React.js front ends with a Node.js and Express back end, built end to end." },
   { name: "REST APIs and backends", detail: "Node.js and Express APIs with MongoDB or PostgreSQL, documented and tested." },
   { name: "Shopify stores", detail: "Shopify storefronts built or customised around your products." },
+  { name: "WordPress websites", detail: "WordPress websites built or customised around your content and business." },
   { name: "AI and WhatsApp integrations", detail: "Gemini, Groq, OpenAI or WhatsApp APIs connected into your product flow." },
   { name: "IoT prototypes", detail: "Hardware and software prototypes with ESP32-CAM, backed by a web dashboard." },
 ] as const;
@@ -121,6 +123,7 @@ export const faqs = [
   { q: "Who is Nishant Kushwaha?", a: "Nishant Kushwaha is a full stack (MERN) developer based in Jabalpur, Madhya Pradesh, India. He is a B.Tech student in IoT and Cybersecurity at Shri Ram Institute of Science & Technology and a MERN Stack Developer Intern at ADRS Techno Pvt. Ltd." },
   { q: "Can Nishant build my website, web app or API?", a: "Yes. He builds React.js interfaces, Node.js and Express APIs and MongoDB or PostgreSQL databases, and ships them as working products. APIFlowy, an API automation platform, is live as a demo." },
   { q: "Does Nishant build Shopify stores?", a: "Yes. He builds and customises Shopify storefronts, including a Shopify store for eSIM products shown at a high level because details are confidential." },
+  { q: "Does Nishant build WordPress websites?", a: "Yes. He builds and customises WordPress websites around your content and business." },
   { q: "Can Nishant build IoT devices or prototypes?", a: "He builds IoT prototypes that pair hardware with software. His ESP32-CAM attendance system is a prototype that connects a camera device to a web back end." },
   { q: "Can Nishant add AI or WhatsApp features to my product?", a: "He integrates third-party AI and messaging APIs such as Gemini, Groq, OpenAI and WhatsApp into products. These are integrations inside the applications he builds." },
   { q: "Is Nishant available for hire?", a: "He is open to full-time developer roles and welcomes project enquiries from clients. The fastest way to reach him is by email, GitHub or LinkedIn, and he works remotely with teams and clients." },
